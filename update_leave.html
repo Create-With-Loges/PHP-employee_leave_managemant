@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Update Leave Status</title>
+</head>
+<body class="ulb">
+    <div class="uld">
+        <h1 class="heading12">Update Leave Status</h1>
+        <form action="update_leave.php" method="POST" class="ulf">
+            <input type="number" name="leave_id" placeholder="Leave Application ID" required>
+            <select name="status" required class="uls"><br><br>
+                <option value="Approved" class="uls">Approved</option><br><br>
+                <option value="Rejected" class="uls">Rejected</option><br><br>
+                <option value="Pending" class="uls">Pending</option><br><br>
+            </select><br><br>
+         <button type="submit" class="btn" >Update Status</button><br><br><br><br>
+        </form> 
+        <a href="admin_table.html" style="align-content: center;"><button type="submit"  class="btn">GO BACK</button></a><br><br>
+    </div>
+</body>
+</html>
+

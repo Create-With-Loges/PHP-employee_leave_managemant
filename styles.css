@@ -1,0 +1,83 @@
+.std ,.atd{
+    text-align: center;
+    margin-top: 10%;
+    
+}
+.logerr{
+    text-align: center;
+    color: red;
+   margin-top: 10%;
+  
+}
+.errmsg{
+    text-align: center;
+    margin-top: 10%;
+}
+.leaves-container,.ald,.sld,.atd,.std,.aplb,.dlb,.ind,.uld{
+    text-align: center;
+    margin: 30%;
+    margin-top: 10%;
+    border: 5px solid greenyellow;
+    border-radius: 18px;
+    border-style:double;
+}
+.tablecontainer{
+    text-align: center;
+
+}
+.btn{
+    background-color: rgb(209, 240, 162);
+    color:black ;
+    border-color:greenyellow ;
+    border-radius: 5px;
+    border: none;
+    padding: 8px;
+   
+}
+th,.tablehead{
+    background-color: rgb(209, 240, 162);
+    color:rgb(58, 56, 56) ;
+    border-color:greenyellow ;
+    border-radius: 5px;
+    border:2px  ;
+    padding: 8px;
+}
+.view_table{
+    text-align: center;
+background-color: rgb(234, 241, 230);
+color:black ;
+border-color:greenyellow ;
+border-radius: 5px;
+margin: auto;
+margin-bottom: 20px;
+padding: 8px;
+}
+.uls{
+    padding: 5px;
+    color: rgb(87, 78, 78);
+   background-color:  rgb(209, 240, 162);
+   border-radius: 5px;
+   border-color:rgb(55, 219, 5) ;
+}
+input{
+    padding: 8px;
+    color: rgb(97, 91, 91);
+   background-color:  rgb(209, 240, 162);
+   border-radius: 5px;
+   border-color:rgb(55, 219, 5) ;
+}
+
+a{
+    color: black;
+    text-decoration: none;
+    padding: 8px;
+    background-color:rgb(209, 240, 162);
+    border-radius: 5px;
+}
+.h3{
+    display: none;
+}
+.ulbtn{
+    align-content: end;
+
+}
